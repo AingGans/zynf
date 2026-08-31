@@ -23,7 +23,7 @@ let {
 const {
 	MongoClient
 } = require("mongodb");
-const uri = "mongodb+srv://kocakgeming:kocakgeming@cluster0.z47qy.mongodb.net/?retryWrites=true&w=majority";
+const uri = "mongodb+srv://dimascapung:dimas2005@cluster0.yfcbzxp.mongodb.net/?appName=Cluster0";
 
 const client = new MongoClient(uri);
 async function connectToDatabase(){
